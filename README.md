@@ -62,7 +62,7 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 
 ## GitHub Activity
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
 </p>
 
@@ -84,8 +84,31 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=krishnasaha-30&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
+</p> -->
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
 </p>
 
+<table align="center">
+  <tr>
+    <td valign="top" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+    </td>
+    <td valign="top" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnasaha-30&theme=tokyonight&hide_border=true" alt="Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=krishnasaha-30&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+</p>
 <br/>
 
 <img src="./banner-footer.svg" width="100%"/>
