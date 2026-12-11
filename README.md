@@ -60,7 +60,7 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 
 <br/>
 
-## GitHub Activity
+
 
 <!-- <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
