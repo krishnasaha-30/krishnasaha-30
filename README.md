@@ -75,7 +75,7 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
 </p>
 
-<table align="center">
+<!-- <table align="center">
 <tr>
 <td valign="top" width="50%">
 <img src="https://github-readme-stats.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
@@ -84,6 +84,22 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </td>
 </tr>
+</table> -->
+<table align="center">
+  <tr>
+    <td valign="top" align="center" width="33%">
+      <b>Frontend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="Frontend" />
+    </td>
+    <td valign="top" align="center" width="33%">
+      <b>Backend</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres,py&theme=dark" alt="Backend" />
+    </td>
+    <td valign="top" align="center" width="33%">
+      <b>Tools</b><br/><br/>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Tools" />
+    </td>
+  </tr>
 </table>
 
 <p align="center">
