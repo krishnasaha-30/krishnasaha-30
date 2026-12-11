@@ -42,50 +42,6 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 ## Tech Stack
 
 <table align="center">
-<tr>
-<td valign="top" align="center" width="33%">
-
-**Frontend**
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind&theme=dark" alt="Frontend"/>
-
-</td>
-<td valign="top" align="center" width="33%">
-
-**Backend**
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Backend"/>
-
-</td>
-<td valign="top" align="center" width="33%">
-
-**Tools**
-<br/><br/>
-<img src="https://skillicons.dev/icons?i=git,vscode&theme=dark" alt="Tools"/>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
-</p>
-
-<!-- <table align="center">
-<tr>
-<td valign="top" width="50%">
-<img src="https://github-readme-stats.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-</td>
-<td valign="top" width="50%">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</td>
-</tr>
-</table> -->
-<table align="center">
   <tr>
     <td valign="top" align="center" width="33%">
       <b>Frontend</b><br/><br/>
@@ -101,6 +57,26 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
     </td>
   </tr>
 </table>
+
+<br/>
+
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=krishnasaha-30&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
+</p>
+
+<table align="center">
+<tr>
+<td valign="top" width="50%">
+<img src="https://github-readme-stats.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+</td>
+<td valign="top" width="50%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</td>
+</tr>
+</table> 
+
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=krishnasaha-30&theme=tokyonight&hide_border=true" alt="Streak Stats"/>
