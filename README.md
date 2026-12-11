@@ -94,10 +94,10 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 <table align="center">
   <tr>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=krishnasaha-30&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
     </td>
     <td valign="top" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=krishnasaha-30&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
     </td>
   </tr>
 </table>
@@ -107,7 +107,7 @@ Aspiring Software Engineer focused on building scalable, full-stack web applicat
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=krishnasaha-30&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
+  <img src="https://github-profile-trophy-tau.vercel.app/?username=krishnasaha-30&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies" />
 </p>
 <br/>
 
