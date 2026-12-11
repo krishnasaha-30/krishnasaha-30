@@ -1,7 +1,11 @@
 <img src="./banner_tech.svg" width="100%"/>
 
-<p align="center">
+<!-- <p align="center">
   <img src="./profile-circle.png" width="140" alt="Krishna Saha"/>
+</p> -->
+
+<p align="center">
+  <img src="./professionalPhoto.jpg" width="160" height="160" style="border-radius: 50%;" alt="Krishna Saha" />
 </p>
 
 <h1 align="center">Krishna Saha</h1>
