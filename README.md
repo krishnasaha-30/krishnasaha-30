@@ -5,7 +5,7 @@
 </p> -->
 
 <p align="center">
-  <img src="./professionalPhoto.jpg" width="160" height="160" style="border-radius: 50%;" alt="Krishna Saha" />
+  <img src="https://wsrv.nl/?url=raw.githubusercontent.com/krishnasaha-30/krishnasaha-30/main/professionalPhoto.jpg&w=320&h=320&fit=cover&a=top&mask=circle&output=png" width="160" height="160" alt="Krishna Saha" />
 </p>
 
 <h1 align="center">Krishna Saha</h1>
